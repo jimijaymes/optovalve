@@ -43,7 +43,7 @@ OptoValveEditor::OptoValveEditor(OptoValveProcessor& p) : AudioProcessorEditor(p
         k.slider.setColour(juce::Slider::textBoxBackgroundColourId, juce::Colours::transparentBlack);
         addAndMakeVisible(k.slider);
         k.label.setText(names[i], juce::dontSendNotification);
-        k.label.setJustificationType(juce::Justification::centred);
+        k.label.setJustificationType(juce::Justification::centred);k.label.setMinimumHorizontalScale(0.68f);
         k.label.setColour(juce::Label::textColourId, cream);
         k.label.setFont(juce::Font(juce::FontOptions(12.0f, juce::Font::bold)));
         addAndMakeVisible(k.label);
