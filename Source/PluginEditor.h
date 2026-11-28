@@ -6,6 +6,10 @@ class OptoValveEditor final : public juce::AudioProcessorEditor, private juce::T
 public:
     explicit OptoValveEditor(OptoValveProcessor&);
     void paint(juce::Graphics&) override;
+    void paintPanel(juce::Graphics&);
+    struct ZoomPanel : juce::Component { std::function<void(juce::Graphics&)> draw; void paint(juce::Graphics& g) override { if(draw)draw(g); } } zoomPanel;
+    juce::ComboBox zoomChoice;
+    bool zoomReady=false;
     void resized() override;
 private:
     class DialLookAndFeel final : public juce::LookAndFeel_V4 {
