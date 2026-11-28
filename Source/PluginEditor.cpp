@@ -149,10 +149,10 @@ void OptoValveEditor::resized()
         const int x=32+(i%4)*182;
         const int y=135+(i/4)*167;
         knobs[(size_t)i].slider.setBounds(x,y,136,113);
-        knobs[(size_t)i].label.setBounds(x-5,y+110,146,25);
+        knobs[(size_t)i].label.setBounds(x-5,y+117,146,25);
     }
     knobs[8].slider.setBounds(32,465,136,113);
-    knobs[8].label.setBounds(27,575,146,25);
+    knobs[8].label.setBounds(27,582,146,25);
     modeLabel.setBounds(784,192,210,22);
     mode.setBounds(798,218,185,30);
     releaseLabel.setBounds(784,266,210,22);
